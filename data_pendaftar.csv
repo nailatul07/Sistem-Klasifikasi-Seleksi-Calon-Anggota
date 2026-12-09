@@ -1,0 +1,301 @@
+id_pendaftar,ipk,tes_tulis,wawancara,pengalaman_org,berkas_lengkap,divisi,status
+P001,3.5,57.0,79.0,0,3,Acara dan Diplomasi,Ditolak
+P002,3.31,61.0,59.0,3,1,Riset dan Kajian,Ditolak
+P003,3.54,78.0,80.0,3,3,Acara dan Diplomasi,Diterima
+P004,3.81,76.0,86.0,1,3,Acara dan Diplomasi,Diterima
+P005,3.28,68.0,75.0,0,3,Riset dan Kajian,Ditolak
+P006,3.28,70.0,93.0,0,3,Media Kreatif,Diterima
+P007,3.82,85.0,61.0,2,3,Hubungan Eksternal,Diterima
+P008,3.58,60.0,55.0,4,3,Sumber Daya Manusia,Ditolak
+P009,3.21,75.0,49.0,2,3,Acara dan Diplomasi,Ditolak
+P010,3.51,65.0,88.0,0,3,Sumber Daya Manusia,Diterima
+P011,3.21,65.0,78.0,2,3,Riset dan Kajian,Ditolak
+P012,3.21,82.0,69.0,1,3,Sumber Daya Manusia,Diterima
+P013,3.42,79.0,73.0,2,3,Riset dan Kajian,Diterima
+P014,2.78,79.0,56.0,0,3,Sumber Daya Manusia,Ditolak
+P015,2.83,85.0,99.0,2,3,Hubungan Eksternal,Diterima
+P016,3.18,68.0,72.0,1,3,Hubungan Eksternal,Diterima
+P017,3.05,77.0,71.0,4,3,Hubungan Eksternal,Diterima
+P018,3.44,64.0,79.0,1,2,Hubungan Eksternal,Ditolak
+P019,3.08,72.0,76.0,2,3,Hubungan Eksternal,Ditolak
+P020,2.93,66.0,73.0,4,1,Hubungan Eksternal,Ditolak
+P021,3.79,69.0,61.0,0,3,Riset dan Kajian,Ditolak
+P022,3.28,76.0,76.0,4,3,Acara dan Diplomasi,Ditolak
+P023,3.37,57.0,93.0,2,3,Sumber Daya Manusia,Diterima
+P024,2.92,95.0,86.0,0,3,Hubungan Eksternal,Ditolak
+P025,3.19,55.0,89.0,1,3,Riset dan Kajian,Ditolak
+P026,3.38,52.0,64.0,2,3,Riset dan Kajian,Ditolak
+P027,3.0,83.0,58.0,0,2,Riset dan Kajian,Ditolak
+P028,3.46,78.0,68.0,1,3,Acara dan Diplomasi,Diterima
+P029,3.17,76.0,71.0,1,2,Sumber Daya Manusia,Ditolak
+P030,3.26,76.0,83.0,2,1,Acara dan Diplomasi,Ditolak
+P031,3.17,68.0,50.0,0,3,Media Kreatif,Ditolak
+P032,3.91,56.0,88.0,3,3,Riset dan Kajian,Diterima
+P033,3.35,69.0,68.0,4,3,Media Kreatif,Ditolak
+P034,3.03,59.0,65.0,4,3,Hubungan Eksternal,Ditolak
+P035,3.6,81.0,58.0,2,3,Hubungan Eksternal,Diterima
+P036,2.98,66.0,50.0,0,3,Acara dan Diplomasi,Ditolak
+P037,3.41,57.0,80.0,2,3,Sumber Daya Manusia,Diterima
+P038,2.76,64.0,71.0,0,3,Media Kreatif,Ditolak
+P039,2.95,73.0,55.0,0,1,Sumber Daya Manusia,Ditolak
+P040,3.41,61.0,54.0,1,3,Acara dan Diplomasi,Ditolak
+P041,3.57,57.0,66.0,1,3,Hubungan Eksternal,Ditolak
+P042,3.4,71.0,90.0,2,3,Sumber Daya Manusia,Diterima
+P043,3.32,71.0,67.0,2,3,Sumber Daya Manusia,Ditolak
+P044,3.26,61.0,52.0,1,3,Hubungan Eksternal,Ditolak
+P045,2.91,62.0,67.0,0,3,Media Kreatif,Ditolak
+P046,3.13,71.0,67.0,4,3,Hubungan Eksternal,Ditolak
+P047,3.21,49.0,38.0,1,3,Sumber Daya Manusia,Ditolak
+P048,3.67,50.0,69.0,1,3,Media Kreatif,Ditolak
+P049,3.45,59.0,67.0,0,3,Media Kreatif,Ditolak
+P050,2.82,65.0,78.0,2,1,Hubungan Eksternal,Ditolak
+P051,3.45,72.0,92.0,2,2,Sumber Daya Manusia,Diterima
+P052,3.23,87.0,84.0,0,1,Acara dan Diplomasi,Ditolak
+P053,3.15,79.0,67.0,0,3,Sumber Daya Manusia,Diterima
+P054,3.53,66.0,57.0,2,3,Riset dan Kajian,Ditolak
+P055,3.66,68.0,100.0,2,2,Acara dan Diplomasi,Diterima
+P056,3.63,55.0,71.0,0,3,Media Kreatif,Ditolak
+P057,3.1,68.0,70.0,4,1,Acara dan Diplomasi,Ditolak
+P058,3.26,64.0,70.0,0,3,Media Kreatif,Ditolak
+P059,3.45,72.0,72.0,1,3,Media Kreatif,Diterima
+P060,3.64,57.0,68.0,4,2,Acara dan Diplomasi,Diterima
+P061,3.21,75.0,63.0,1,3,Media Kreatif,Ditolak
+P062,3.29,88.0,63.0,2,3,Media Kreatif,Diterima
+P063,3.02,67.0,70.0,1,3,Riset dan Kajian,Ditolak
+P064,2.99,73.0,63.0,0,3,Sumber Daya Manusia,Ditolak
+P065,3.59,77.0,61.0,4,3,Sumber Daya Manusia,Diterima
+P066,3.76,63.0,71.0,1,3,Riset dan Kajian,Ditolak
+P067,3.33,71.0,67.0,3,3,Acara dan Diplomasi,Diterima
+P068,3.65,68.0,88.0,0,3,Hubungan Eksternal,Diterima
+P069,3.46,69.0,38.0,0,3,Hubungan Eksternal,Ditolak
+P070,3.16,58.0,83.0,0,3,Hubungan Eksternal,Ditolak
+P071,3.46,68.0,85.0,2,3,Riset dan Kajian,Diterima
+P072,3.81,74.0,45.0,1,2,Riset dan Kajian,Ditolak
+P073,3.34,87.0,66.0,3,2,Media Kreatif,Ditolak
+P074,3.82,80.0,66.0,1,3,Hubungan Eksternal,Diterima
+P075,2.56,96.0,53.0,4,2,Acara dan Diplomasi,Ditolak
+P076,3.6,58.0,61.0,0,3,Acara dan Diplomasi,Ditolak
+P077,3.38,79.0,57.0,3,3,Hubungan Eksternal,Ditolak
+P078,3.26,70.0,91.0,2,2,Hubungan Eksternal,Ditolak
+P079,3.38,96.0,81.0,2,3,Hubungan Eksternal,Diterima
+P080,2.75,57.0,85.0,3,3,Riset dan Kajian,Ditolak
+P081,3.28,57.0,79.0,2,3,Riset dan Kajian,Ditolak
+P082,3.46,60.0,56.0,2,3,Riset dan Kajian,Ditolak
+P083,3.79,40.0,64.0,0,3,Sumber Daya Manusia,Diterima
+P084,3.19,61.0,76.0,0,3,Acara dan Diplomasi,Ditolak
+P085,3.11,58.0,55.0,4,1,Acara dan Diplomasi,Ditolak
+P086,3.2,70.0,79.0,2,3,Media Kreatif,Ditolak
+P087,3.62,72.0,67.0,2,3,Riset dan Kajian,Diterima
+P088,3.45,92.0,66.0,1,3,Sumber Daya Manusia,Diterima
+P089,3.19,80.0,79.0,0,3,Sumber Daya Manusia,Ditolak
+P090,3.5,61.0,75.0,0,3,Acara dan Diplomasi,Ditolak
+P091,3.38,56.0,66.0,2,2,Riset dan Kajian,Ditolak
+P092,3.64,74.0,84.0,1,2,Media Kreatif,Diterima
+P093,3.14,51.0,57.0,0,3,Riset dan Kajian,Ditolak
+P094,3.25,92.0,77.0,1,3,Hubungan Eksternal,Ditolak
+P095,3.23,83.0,77.0,0,3,Riset dan Kajian,Ditolak
+P096,2.91,62.0,66.0,1,3,Hubungan Eksternal,Ditolak
+P097,3.44,46.0,74.0,0,3,Hubungan Eksternal,Ditolak
+P098,3.43,86.0,55.0,2,2,Media Kreatif,Diterima
+P099,3.35,67.0,81.0,1,3,Acara dan Diplomasi,Ditolak
+P100,3.28,84.0,68.0,1,3,Riset dan Kajian,Diterima
+P101,2.93,47.0,64.0,0,3,Hubungan Eksternal,Ditolak
+P102,3.22,60.0,83.0,0,3,Riset dan Kajian,Ditolak
+P103,3.25,68.0,62.0,1,3,Acara dan Diplomasi,Ditolak
+P104,3.11,69.0,53.0,1,2,Acara dan Diplomasi,Ditolak
+P105,3.3,62.0,51.0,2,3,Sumber Daya Manusia,Ditolak
+P106,3.47,76.0,77.0,0,3,Acara dan Diplomasi,Diterima
+P107,3.92,54.0,55.0,2,3,Media Kreatif,Diterima
+P108,3.4,66.0,91.0,3,2,Hubungan Eksternal,Diterima
+P109,3.43,70.0,45.0,2,3,Sumber Daya Manusia,Ditolak
+P110,3.33,75.0,90.0,0,3,Media Kreatif,Ditolak
+P111,2.77,77.0,73.0,1,2,Riset dan Kajian,Ditolak
+P112,3.34,53.0,69.0,0,2,Hubungan Eksternal,Ditolak
+P113,3.37,48.0,63.0,0,1,Acara dan Diplomasi,Ditolak
+P114,4.0,85.0,75.0,4,3,Hubungan Eksternal,Diterima
+P115,3.29,72.0,70.0,0,3,Riset dan Kajian,Ditolak
+P116,3.44,58.0,83.0,1,3,Sumber Daya Manusia,Diterima
+P117,3.34,88.0,71.0,2,2,Sumber Daya Manusia,Ditolak
+P118,3.0,70.0,72.0,2,3,Sumber Daya Manusia,Ditolak
+P119,3.69,83.0,66.0,1,3,Acara dan Diplomasi,Diterima
+P120,3.58,69.0,69.0,0,3,Media Kreatif,Diterima
+P121,3.59,95.0,74.0,1,3,Media Kreatif,Diterima
+P122,3.08,91.0,49.0,1,2,Hubungan Eksternal,Ditolak
+P123,3.77,65.0,54.0,0,3,Acara dan Diplomasi,Ditolak
+P124,2.93,81.0,79.0,1,3,Sumber Daya Manusia,Ditolak
+P125,3.53,76.0,72.0,0,3,Sumber Daya Manusia,Diterima
+P126,4.0,86.0,68.0,0,3,Riset dan Kajian,Diterima
+P127,3.05,55.0,70.0,1,3,Riset dan Kajian,Ditolak
+P128,3.18,77.0,74.0,0,3,Sumber Daya Manusia,Ditolak
+P129,3.38,82.0,64.0,1,2,Sumber Daya Manusia,Ditolak
+P130,3.2,45.0,61.0,2,2,Acara dan Diplomasi,Ditolak
+P131,2.88,53.0,72.0,3,3,Media Kreatif,Ditolak
+P132,3.37,41.0,58.0,0,3,Riset dan Kajian,Ditolak
+P133,3.03,64.0,75.0,0,3,Media Kreatif,Ditolak
+P134,3.49,77.0,50.0,0,1,Acara dan Diplomasi,Ditolak
+P135,3.07,88.0,82.0,2,2,Sumber Daya Manusia,Ditolak
+P136,3.81,69.0,76.0,2,3,Media Kreatif,Diterima
+P137,3.12,89.0,73.0,0,2,Sumber Daya Manusia,Ditolak
+P138,3.25,50.0,82.0,4,3,Sumber Daya Manusia,Diterima
+P139,3.59,46.0,90.0,0,2,Hubungan Eksternal,Ditolak
+P140,2.98,67.0,82.0,1,3,Media Kreatif,Ditolak
+P141,3.42,73.0,48.0,2,1,Media Kreatif,Ditolak
+P142,3.74,68.0,55.0,3,3,Sumber Daya Manusia,Diterima
+P143,2.87,41.0,63.0,2,1,Acara dan Diplomasi,Ditolak
+P144,3.41,67.0,70.0,3,3,Hubungan Eksternal,Diterima
+P145,3.43,51.0,76.0,1,2,Sumber Daya Manusia,Ditolak
+P146,3.58,77.0,61.0,3,3,Riset dan Kajian,Diterima
+P147,2.98,73.0,72.0,0,3,Riset dan Kajian,Ditolak
+P148,2.95,56.0,61.0,3,3,Hubungan Eksternal,Ditolak
+P149,3.51,61.0,63.0,1,3,Acara dan Diplomasi,Ditolak
+P150,3.44,54.0,53.0,3,3,Sumber Daya Manusia,Ditolak
+P151,3.43,67.0,59.0,1,3,Media Kreatif,Ditolak
+P152,3.45,80.0,54.0,2,3,Hubungan Eksternal,Ditolak
+P153,3.15,55.0,58.0,1,3,Acara dan Diplomasi,Ditolak
+P154,3.42,75.0,83.0,2,3,Media Kreatif,Diterima
+P155,3.44,61.0,59.0,0,3,Riset dan Kajian,Ditolak
+P156,3.14,58.0,100.0,0,3,Riset dan Kajian,Diterima
+P157,3.91,67.0,76.0,0,3,Media Kreatif,Diterima
+P158,3.49,55.0,72.0,0,1,Hubungan Eksternal,Ditolak
+P159,2.99,61.0,60.0,3,3,Riset dan Kajian,Ditolak
+P160,3.55,52.0,78.0,0,3,Sumber Daya Manusia,Ditolak
+P161,3.06,94.0,63.0,4,2,Media Kreatif,Diterima
+P162,3.59,68.0,71.0,1,3,Media Kreatif,Diterima
+P163,3.7,59.0,100.0,0,2,Riset dan Kajian,Diterima
+P164,3.1,71.0,69.0,2,3,Hubungan Eksternal,Ditolak
+P165,3.64,67.0,84.0,2,2,Sumber Daya Manusia,Diterima
+P166,3.47,65.0,62.0,1,3,Hubungan Eksternal,Diterima
+P167,3.6,76.0,70.0,1,3,Acara dan Diplomasi,Diterima
+P168,3.92,78.0,91.0,2,3,Acara dan Diplomasi,Diterima
+P169,3.28,61.0,62.0,0,3,Riset dan Kajian,Ditolak
+P170,3.12,61.0,92.0,4,3,Riset dan Kajian,Diterima
+P171,3.08,64.0,78.0,4,3,Riset dan Kajian,Ditolak
+P172,3.11,38.0,63.0,2,2,Acara dan Diplomasi,Ditolak
+P173,3.33,48.0,78.0,0,3,Hubungan Eksternal,Ditolak
+P174,3.45,86.0,82.0,2,2,Hubungan Eksternal,Diterima
+P175,3.43,89.0,77.0,0,3,Riset dan Kajian,Diterima
+P176,3.6,65.0,51.0,0,3,Sumber Daya Manusia,Ditolak
+P177,3.35,75.0,61.0,0,3,Hubungan Eksternal,Ditolak
+P178,3.79,72.0,67.0,1,3,Acara dan Diplomasi,Ditolak
+P179,3.27,100.0,69.0,3,3,Media Kreatif,Diterima
+P180,4.0,83.0,77.0,2,3,Media Kreatif,Diterima
+P181,3.54,66.0,72.0,2,2,Media Kreatif,Ditolak
+P182,3.09,56.0,54.0,1,3,Sumber Daya Manusia,Ditolak
+P183,3.03,47.0,75.0,1,2,Riset dan Kajian,Ditolak
+P184,3.49,71.0,77.0,1,3,Acara dan Diplomasi,Ditolak
+P185,3.28,58.0,77.0,4,3,Sumber Daya Manusia,Diterima
+P186,3.56,50.0,83.0,0,3,Acara dan Diplomasi,Diterima
+P187,3.49,60.0,80.0,3,1,Acara dan Diplomasi,Ditolak
+P188,3.33,54.0,76.0,1,3,Riset dan Kajian,Ditolak
+P189,3.1,90.0,69.0,1,3,Media Kreatif,Diterima
+P190,2.9,79.0,50.0,2,3,Riset dan Kajian,Ditolak
+P191,3.22,68.0,75.0,1,2,Sumber Daya Manusia,Ditolak
+P192,3.61,87.0,72.0,3,3,Sumber Daya Manusia,Diterima
+P193,3.41,69.0,73.0,3,3,Sumber Daya Manusia,Diterima
+P194,2.98,57.0,55.0,1,3,Riset dan Kajian,Ditolak
+P195,3.4,88.0,57.0,0,3,Acara dan Diplomasi,Ditolak
+P196,3.47,75.0,83.0,1,3,Acara dan Diplomasi,Diterima
+P197,3.08,55.0,70.0,3,3,Hubungan Eksternal,Ditolak
+P198,3.4,66.0,78.0,0,3,Sumber Daya Manusia,Ditolak
+P199,3.37,57.0,70.0,2,3,Acara dan Diplomasi,Ditolak
+P200,3.01,50.0,70.0,2,3,Hubungan Eksternal,Ditolak
+P201,3.46,80.0,81.0,2,3,Acara dan Diplomasi,Diterima
+P202,3.52,93.0,64.0,0,3,Sumber Daya Manusia,Diterima
+P203,3.67,50.0,71.0,2,2,Media Kreatif,Diterima
+P204,3.67,75.0,64.0,3,3,Sumber Daya Manusia,Diterima
+P205,2.94,60.0,65.0,0,2,Riset dan Kajian,Ditolak
+P206,3.07,62.0,66.0,0,3,Acara dan Diplomasi,Ditolak
+P207,3.5,60.0,73.0,4,3,Acara dan Diplomasi,Diterima
+P208,3.5,57.0,64.0,0,3,Riset dan Kajian,Ditolak
+P209,3.5,69.0,85.0,3,3,Riset dan Kajian,Diterima
+P210,4.0,57.0,59.0,1,3,Media Kreatif,Ditolak
+P211,3.52,72.0,68.0,0,3,Acara dan Diplomasi,Diterima
+P212,3.69,67.0,65.0,3,3,Acara dan Diplomasi,Diterima
+P213,3.64,65.0,87.0,1,2,Media Kreatif,Diterima
+P214,3.55,56.0,72.0,1,3,Hubungan Eksternal,Ditolak
+P215,3.26,61.0,82.0,1,2,Media Kreatif,Ditolak
+P216,3.58,78.0,52.0,1,3,Sumber Daya Manusia,Ditolak
+P217,3.12,75.0,73.0,0,3,Acara dan Diplomasi,Ditolak
+P218,3.28,55.0,81.0,1,3,Riset dan Kajian,Ditolak
+P219,3.2,69.0,71.0,4,3,Sumber Daya Manusia,Ditolak
+P220,3.37,78.0,83.0,0,3,Acara dan Diplomasi,Diterima
+P221,4.0,46.0,64.0,2,2,Media Kreatif,Ditolak
+P222,2.79,75.0,87.0,1,3,Sumber Daya Manusia,Ditolak
+P223,3.56,59.0,98.0,2,3,Acara dan Diplomasi,Diterima
+P224,2.87,75.0,66.0,0,3,Hubungan Eksternal,Ditolak
+P225,3.21,58.0,65.0,4,3,Hubungan Eksternal,Ditolak
+P226,3.68,45.0,87.0,1,3,Riset dan Kajian,Diterima
+P227,3.37,47.0,89.0,0,2,Acara dan Diplomasi,Ditolak
+P228,3.03,69.0,64.0,0,3,Hubungan Eksternal,Ditolak
+P229,3.14,71.0,65.0,0,3,Media Kreatif,Ditolak
+P230,3.55,56.0,67.0,1,2,Acara dan Diplomasi,Ditolak
+P231,3.13,76.0,54.0,1,3,Media Kreatif,Ditolak
+P232,3.41,46.0,59.0,3,1,Media Kreatif,Ditolak
+P233,3.36,67.0,58.0,1,1,Hubungan Eksternal,Ditolak
+P234,3.15,52.0,61.0,0,2,Acara dan Diplomasi,Ditolak
+P235,3.99,60.0,70.0,2,3,Sumber Daya Manusia,Diterima
+P236,3.54,69.0,73.0,2,3,Hubungan Eksternal,Diterima
+P237,2.74,57.0,89.0,0,3,Hubungan Eksternal,Ditolak
+P238,3.41,63.0,58.0,0,3,Acara dan Diplomasi,Ditolak
+P239,3.15,81.0,82.0,0,3,Acara dan Diplomasi,Ditolak
+P240,3.61,61.0,67.0,2,3,Media Kreatif,Diterima
+P241,3.11,79.0,69.0,2,3,Acara dan Diplomasi,Ditolak
+P242,3.32,53.0,78.0,1,2,Media Kreatif,Ditolak
+P243,3.5,75.0,57.0,3,3,Hubungan Eksternal,Diterima
+P244,3.61,87.0,75.0,3,2,Riset dan Kajian,Diterima
+P245,2.99,36.0,72.0,1,3,Sumber Daya Manusia,Ditolak
+P246,3.25,58.0,76.0,3,3,Hubungan Eksternal,Ditolak
+P247,3.21,76.0,73.0,0,2,Acara dan Diplomasi,Ditolak
+P248,3.15,65.0,99.0,0,1,Sumber Daya Manusia,Ditolak
+P249,3.88,73.0,62.0,0,3,Riset dan Kajian,Ditolak
+P250,3.47,60.0,64.0,0,3,Riset dan Kajian,Ditolak
+P251,2.97,69.0,63.0,1,1,Media Kreatif,Ditolak
+P252,3.63,66.0,63.0,4,3,Sumber Daya Manusia,Diterima
+P253,3.99,83.0,62.0,0,1,Media Kreatif,Diterima
+P254,3.66,71.0,84.0,0,3,Hubungan Eksternal,Diterima
+P255,2.89,72.0,87.0,1,3,Sumber Daya Manusia,Ditolak
+P256,3.2,63.0,63.0,4,2,Hubungan Eksternal,Ditolak
+P257,3.73,62.0,60.0,1,2,Media Kreatif,Diterima
+P258,3.14,62.0,76.0,1,2,Sumber Daya Manusia,Ditolak
+P259,3.48,73.0,63.0,0,3,Media Kreatif,Ditolak
+P260,3.58,63.0,78.0,0,2,Sumber Daya Manusia,Ditolak
+P261,3.07,72.0,72.0,4,3,Media Kreatif,Diterima
+P262,3.33,95.0,52.0,4,1,Riset dan Kajian,Diterima
+P263,2.5,79.0,89.0,0,3,Media Kreatif,Ditolak
+P264,3.04,64.0,92.0,4,3,Riset dan Kajian,Diterima
+P265,3.27,84.0,63.0,2,3,Media Kreatif,Diterima
+P266,2.98,63.0,65.0,3,3,Sumber Daya Manusia,Ditolak
+P267,3.84,42.0,73.0,1,3,Sumber Daya Manusia,Diterima
+P268,2.92,55.0,74.0,1,3,Sumber Daya Manusia,Ditolak
+P269,3.22,44.0,78.0,1,3,Acara dan Diplomasi,Ditolak
+P270,3.39,63.0,94.0,2,3,Hubungan Eksternal,Diterima
+P271,3.78,68.0,68.0,0,2,Sumber Daya Manusia,Diterima
+P272,2.92,90.0,60.0,0,3,Riset dan Kajian,Diterima
+P273,3.7,72.0,53.0,1,3,Sumber Daya Manusia,Ditolak
+P274,3.35,65.0,61.0,2,2,Acara dan Diplomasi,Ditolak
+P275,3.06,79.0,70.0,0,3,Riset dan Kajian,Ditolak
+P276,3.49,39.0,92.0,2,3,Acara dan Diplomasi,Diterima
+P277,3.41,71.0,64.0,4,3,Riset dan Kajian,Diterima
+P278,3.17,78.0,73.0,0,3,Media Kreatif,Ditolak
+P279,3.37,49.0,70.0,2,3,Hubungan Eksternal,Ditolak
+P280,3.23,83.0,84.0,1,1,Hubungan Eksternal,Diterima
+P281,3.38,72.0,100.0,3,3,Acara dan Diplomasi,Diterima
+P282,3.55,63.0,64.0,0,3,Hubungan Eksternal,Ditolak
+P283,3.83,76.0,64.0,2,1,Acara dan Diplomasi,Diterima
+P284,2.98,98.0,83.0,3,3,Acara dan Diplomasi,Diterima
+P285,3.99,70.0,78.0,4,3,Acara dan Diplomasi,Diterima
+P286,2.76,71.0,92.0,2,2,Hubungan Eksternal,Ditolak
+P287,3.3,62.0,77.0,1,3,Acara dan Diplomasi,Diterima
+P288,3.53,57.0,66.0,2,2,Hubungan Eksternal,Ditolak
+P289,3.43,79.0,77.0,3,1,Acara dan Diplomasi,Diterima
+P290,3.16,57.0,83.0,1,2,Sumber Daya Manusia,Ditolak
+P291,3.29,69.0,80.0,0,3,Acara dan Diplomasi,Ditolak
+P292,3.2,62.0,76.0,4,3,Riset dan Kajian,Diterima
+P293,3.17,74.0,83.0,2,3,Acara dan Diplomasi,Diterima
+P294,3.6,72.0,84.0,2,3,Media Kreatif,Diterima
+P295,3.46,81.0,87.0,0,2,Acara dan Diplomasi,Diterima
+P296,3.14,61.0,78.0,2,3,Riset dan Kajian,Diterima
+P297,3.62,64.0,68.0,1,3,Riset dan Kajian,Ditolak
+P298,3.44,55.0,72.0,2,3,Hubungan Eksternal,Ditolak
+P299,3.59,62.0,84.0,0,2,Sumber Daya Manusia,Diterima
+P300,3.54,73.0,60.0,2,3,Acara dan Diplomasi,Ditolak
