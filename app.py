@@ -203,6 +203,9 @@ st.markdown(
     hr { border-color: var(--line); }
     footer {visibility: hidden;}
     #MainMenu {visibility: hidden;}
+    [data-testid="stToolbar"] {
+    display: none !important;
+}
     </style>
     """,
     unsafe_allow_html=True,
