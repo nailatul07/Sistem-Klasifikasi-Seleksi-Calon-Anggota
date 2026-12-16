@@ -1,7 +1,3 @@
-# app.py
-# NEXUS - Sistem Klasifikasi Seleksi Calon Anggota FPCI UNEJ
-# Jalankan lokal: streamlit run app.py
-
 import os
 import html
 import numpy as np
@@ -18,9 +14,6 @@ from sklearn.pipeline import make_pipeline
 import latih_model as lm
 
 
-# ---------------------------------------------------------------------
-# KONFIGURASI HALAMAN
-# ---------------------------------------------------------------------
 st.set_page_config(
     page_title="NEXUS | Seleksi Anggota FPCI UNEJ",
     page_icon="🧭",
@@ -40,9 +33,6 @@ NAMA_FITUR = {
     "berkas_lengkap": "Berkas yang diunggah",
 }
 
-# ---------------------------------------------------------------------
-# TEMA / CSS
-# ---------------------------------------------------------------------
 st.markdown(
     """
     <style>
@@ -218,10 +208,6 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-
-# ---------------------------------------------------------------------
-# FUNGSI BANTU DATA DAN MODEL
-# ---------------------------------------------------------------------
 @st.cache_data
 def baca_data():
     if not os.path.exists(FILE_DATA):
@@ -362,20 +348,6 @@ halaman = st.sidebar.radio(
     ],
     label_visibility="collapsed",
 )
-
-st.sidebar.markdown("---")
-st.sidebar.markdown(
-    """
-    <div style="font-size:11px;line-height:1.7;color:#DCE6F2">
-        <b style="color:#E7C779">KELOMPOK 3 · NEXUS</b><br>
-        D4 Teknologi Rekayasa Perangkat Lunak<br>
-        Politeknik Negeri Banyuwangi<br><br>
-        <span style="color:#AFC0D4">Data yang digunakan merupakan data simulasi.</span>
-    </div>
-    """,
-    unsafe_allow_html=True,
-)
-
 
 # ---------------------------------------------------------------------
 # BERANDA
